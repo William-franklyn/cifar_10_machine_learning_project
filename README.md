@@ -115,6 +115,14 @@ cifar10_project/
 ```
 
 ---
+Or by using yml
+
+git clone <repo>
+cd cifar_project
+conda env create -f environment.yml
+conda activate classifier_env
+python train_cifar10.py
+---
 
 ## 👨‍💻 Author
 
