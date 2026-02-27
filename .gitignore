@@ -1,0 +1,9 @@
+*.pth
+*.pt
+data/
+*.tar.gz
+__pycache__/
+*.pyc
+env/
+classifier_env/
+
